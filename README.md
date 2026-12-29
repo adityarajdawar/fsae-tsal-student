@@ -1,4 +1,4 @@
-# TSAL, student version
+# TSAL
 
 **Project by Adityaraj Dawar**
 
