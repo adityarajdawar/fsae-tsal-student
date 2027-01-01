@@ -10,7 +10,7 @@ comparators and a 555. Made for a 400 V pack (600 V maximum), 12 V LV and relays
 | `red-board` | inverter / DC-link enclosure | flashes red at 3.5 Hz above 54 V |
 | `green-board` | accumulator container | green, and the cockpit "TS off" light, only when it's safe |
 
-**Status:** schematics done and simulated, both PCBs placed and routed, DRC clean. **Nothing has been built or tested.**
+**Status:** schematics done, both PCBs placed and routed, DRC clean. **Nothing has been built or tested.**
 
 ![Green board](green-board/board-top.png)
 
@@ -27,7 +27,6 @@ Work through [HOW_IT_WORKS.md](HOW_IT_WORKS.md) with a calculator before buildin
 | `bom.csv` | parts for both boards |
 | [HOW_IT_WORKS.md](HOW_IT_WORKS.md) | every block, with the math |
 | [BENCH_TEST.md](BENCH_TEST.md) | what to measure before it goes in the car |
-| `check/` | simulates the netlists: `pip install numpy`, then `python check/simulate.py` |
 
 ## The layout
 
