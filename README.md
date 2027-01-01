@@ -14,8 +14,7 @@ comparators and a 555. Made for a 400 V pack (600 V maximum), 12 V LV and relays
 
 ![Green board](green-board/board-top.png)
 
-[HOW_IT_WORKS.md](HOW_IT_WORKS.md) with a calculator
-before you use it, tell your team where it came from, and change what you don't agree with.
+Work through [HOW_IT_WORKS.md](HOW_IT_WORKS.md) with a calculator before building or using this board.
 
 ## Files
 
